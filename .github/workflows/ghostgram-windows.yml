@@ -1,4 +1,4 @@
-name: Ghostgram Windows Release
+name: HunteraGram Windows Release
 
 on:
   push:
