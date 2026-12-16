@@ -205,7 +205,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         name: Upload Ghostgram.exe artifact.
         with:
-          name: Ghostgram-Windows-x64-Release
+          name: HunteraGram-Windows-x64-Release
           path: artifact\
           retention-days: 14
 # trigger build 1779279523 (split cache restore/save so deps persist even if compile fails)
