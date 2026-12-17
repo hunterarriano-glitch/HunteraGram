@@ -3,7 +3,7 @@ name: HunteraGram Windows Release
 on:
   push:
     branches:
-      - HunteraGram
+      - ghostgram
       - master
     paths-ignore:
       - 'docs/**'
